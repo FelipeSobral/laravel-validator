@@ -32,5 +32,10 @@
             "Prettus\\Validator\\": "src/Prettus/Validator/"
         }
     },
+    "extra": {
+        "branch-alias": {
+            "dev-l13-support": "1.7.x-dev"
+        }
+    },
     "minimum-stability": "stable"
 }
